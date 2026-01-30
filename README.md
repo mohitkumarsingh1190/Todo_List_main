@@ -34,7 +34,7 @@ The app allows users to:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Himanshu-Joshi45/To-Do-Web.git
+   git clone https://github.com/mohitkumarsingh1190/Todo_List_main.git
    ```
 
 2. Install dependencies:
@@ -92,8 +92,8 @@ The app allows users to:
 
 ## 👨‍💻 Developer
 
-Himanshu Joshi
-- [GitHub](https://github.com/Himanshu-Joshi45)
+Mohit Singh Rathore
+- [GitHub]((https://github.com/mohitkumarsingh1190/Todo_List_main.git))
 
 =======
 # Todo_List_main
