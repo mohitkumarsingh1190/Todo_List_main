@@ -75,19 +75,19 @@ The app allows users to:
 
 ### Login Page
 
-![Login Page](screenshots/Login.png)
+![Login Page]
 
 ### Register Page
 
-![Todos](screenshots/Register.png)
+![Todos]
 
 ### Dashboard
 
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard]
 
 ### Todos Page
 
-![Todos](screenshots/todo3.png)
+![Todos]
 
 
 ## 👨‍💻 Developer
